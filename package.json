@@ -18,9 +18,6 @@
     "@graphql-tools/url-loader": "^10.0.10",
     "graphql": "^17.1.0"
   },
-  "overrides": {
-    "@graphql-markdown/utils": "^1.15.0"
-  },
   "devDependencies": {
     "@argos-ci/playwright": "^8.0.4",
     "@playwright/test": "^1.66.0",
